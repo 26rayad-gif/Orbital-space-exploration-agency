@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ingenuity Mars Helicopter | 3D Model</title>
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+  <style>
+    html, body {
+      margin: 0;
+      height: 100%;
+      background: #0b0d17;
+      color: #ffffff;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    header {
+      text-align: center;
+      padding: 16px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 28px;
+    }
+    p {
+      margin: 6px 0 0;
+      color: #aab;
+      font-size: 14px;
+    }
+    model-viewer {
+      width: 100%;
+      height: calc(100% - 100px);
+      background: #0b0d17;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Ingenuity Mars Helicopter</h1>
+    <p>Drag to rotate, scroll or pinch to zoom</p>
+  </header>
+
+  <model-viewer
+    src="ingenuity-helicopter.glb"
+    alt="3D model of Ingenuity Mars Helicopter"
+    camera-controls
+    auto-rotate
+    shadow-intensity="1"
+    exposure="1"
+    environment-image="neutral"
+    ar
+    loading="eager">
+  </model-viewer>
+</body>
+</html>
